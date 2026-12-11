@@ -947,4 +947,5 @@ else {
   } catch (e) { check("activer-pro --position : " + e.message, false); }
   finally { rmSync(tmp, { recursive: true, force: true }); } }
 
-console.log(ko ? `\n${ko} PROBLÈME(S) sur ${ok + ko} vérifications` : `\nTO
+console.log(ko ? `\n${ko} PROBLÈME(S) sur ${ok + ko} vérifications` : `\nTOUT PASSE (${ok} vérifications)`);
+process.exit(ko ? 1 : 0);

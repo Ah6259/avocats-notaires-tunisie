@@ -925,4 +925,8 @@ pagesVideo(root, {
       { page: `fiche/${f1.id}/`, nom: `fiche d'un professionnel (${f1.nom}) : bouton « Appeler » avec le numéro`, lire: '.fiche a[data-clic="tel"]' });
     if (AVEC_PAGES_METIER) sc.push({ page: `metier/${m.id}/${g[0]}/`, nom: `page « ${m.fr_pl} à ${g[1]} » : nombre de fiches affiché`, lire: ".hero .intro" });
     // en DERNIER : la langue choisie reste en mémoire du navigateur pour les visites suivantes
-    sc.push({ page: "", nom: "accueil en arabe (bouton ع) : page lisi
+    sc.push({ page: "", nom: "accueil en arabe (bouton ع) : page lisible, nombre de résultats", etapes: [{ sel: "button.langue", clic: true }], lire: "#compte" });
+  }
+  writeFileSync(join(root, "tools", "scenarios-visiteur.json"), JSON.stringify(sc, null, 1) + "\n", "utf8");
+}
+console.log(`${Object.keys(pages).length} pages (${FICHES.length} fiches, ${retraits.size} retirée(s)), version ${V}`);
