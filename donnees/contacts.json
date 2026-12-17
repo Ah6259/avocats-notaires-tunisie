@@ -1,6 +1,12 @@
 {
- "fiches": {},
- "lu_le": "2026-12-09",
+ "fiches": {
+  "web-mj-huissier-siliana-1": 1,
+  "web-mj-huissier-siliana-2": 1,
+  "web-mj-huissier-siliana-3": 1,
+  "web-mj-traducteur-ariana-2": 1,
+  "web-mj-traducteur-tataouine-2": 2
+ },
+ "lu_le": "2026-12-17",
  "mois": "2026-11",
  "source": "GoatCounter"
 }
