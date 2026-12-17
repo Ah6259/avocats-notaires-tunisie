@@ -338,22 +338,6 @@
    "osm": "https://www.openstreetmap.org/node/7495182299"
   },
   {
-   "id": "osm-n9831815182",
-   "source": "osm",
-   "metier": "avocat",
-   "nom": "Kamel El Haddad",
-   "nom_ar": null,
-   "gouvernorat": "tataouine",
-   "ville": "تطاوين",
-   "adresse": "نهج الطيب الغرياني",
-   "tel": null,
-   "site": null,
-   "horaires": null,
-   "lat": 32.92764,
-   "lon": 10.450419,
-   "osm": "https://www.openstreetmap.org/node/9831815182"
-  },
-  {
    "id": "osm-n6409206820",
    "source": "osm",
    "metier": "avocat",
