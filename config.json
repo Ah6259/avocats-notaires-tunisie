@@ -21,6 +21,20 @@
     "fr": "Annuaire gratuit des avocats, notaires, huissiers de justice et traducteurs en Tunisie : adresse, téléphone et itinéraire, gouvernorat par gouvernorat. Sans inscription.",
     "ar": "دليل مجاني للمحامين وعدول الإشهاد وعدول التنفيذ والمترجمين في تونس: العنوان والهاتف والطريق، ولاية بولاية. دون تسجيل."
   },
+  "titre_court": {
+    "fr": [
+      "Avocats, notaires et huissiers en Tunisie,",
+      "par gouvernorat"
+    ],
+    "ar": [
+      "المحامون وعدول الإشهاد والتنفيذ في تونس،",
+      "حسب الولاية"
+    ]
+  },
+  "intro_courte": {
+    "fr": "Annuaire gratuit des avocats, notaires, huissiers et traducteurs : adresse, téléphone et itinéraire",
+    "ar": "دليل مجاني للمحامين وعدول الإشهاد والتنفيذ والمترجمين: العنوان والهاتف والطريق"
+  },
   "description": "Annuaire gratuit des avocats, notaires, huissiers de justice et traducteurs en Tunisie par gouvernorat : adresse, téléphone, itinéraire. En français et en arabe.",
   "couleur": "#7A1F2E",
   "couleur_fonce": "#561521",
