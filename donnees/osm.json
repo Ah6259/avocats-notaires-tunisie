@@ -210,6 +210,22 @@
    "osm": "https://www.openstreetmap.org/node/11368385418"
   },
   {
+   "id": "osm-n4534972590",
+   "source": "osm",
+   "metier": "avocat",
+   "nom": "Huissier De Justice",
+   "nom_ar": null,
+   "gouvernorat": "gafsa",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.418143,
+   "lon": 8.785521,
+   "osm": "https://www.openstreetmap.org/node/4534972590"
+  },
+  {
    "id": "osm-n11253811650",
    "source": "osm",
    "metier": "avocat",
