@@ -201,8 +201,8 @@
       "fr": "Modèles de documents gratuits",
       "ar": "نماذج وثائق مجانية",
       "url": "https://documents.clicvia.com/",
-      "desc_fr": "Contrats, attestations et démarches, en français et en arabe",
-      "desc_ar": "عقود وشهادات وإجراءات بالعربية والفرنسية",
+      "desc_fr": "Contrats, attestations, démarches",
+      "desc_ar": "عقود وشهادات وإجراءات",
       "logo": "assets/liens/documents.svg",
       "vedette": true
     },
