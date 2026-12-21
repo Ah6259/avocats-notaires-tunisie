@@ -15881,23 +15881,6 @@
    "releve": "2026-12-21"
   },
   {
-   "id": "gmaps-avocat-tunis-cabinet-maitre-imen-nasri",
-   "source": "web",
-   "metier": "avocat",
-   "nom": "Cabinet Maître Imen NASRI",
-   "nom_ar": null,
-   "gouvernorat": "tunis",
-   "ville": "Tunisia",
-   "adresse": "3 rue de Belgique, Bizerte 7000, Tunisia",
-   "tel": "94717553",
-   "site": null,
-   "horaires": null,
-   "lat": 37.270144,
-   "lon": 9.872368,
-   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJryzH13Yf4xIR30OzHZxap1c",
-   "releve": "2026-12-21"
-  },
-  {
    "id": "gmaps-avocat-tunis-cabinet-maitre-islem-gafsia-avocate-a-nabeul",
    "source": "web",
    "metier": "avocat",
