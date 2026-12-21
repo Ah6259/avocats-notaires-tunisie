@@ -15413,6 +15413,57 @@
    "specialites": [
     "روسية"
    ]
+  },
+  {
+   "id": "gmaps-avocat-tunis-cabinet-maitre-ftirich-ghanem-avocat",
+   "source": "web",
+   "metier": "avocat",
+   "nom": "Cabinet Maitre Ftirich Ghanem avocat",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Tunisia",
+   "adresse": "160 Boulevard Mohammed Ali, Gabes 6001, Tunisia",
+   "tel": "98533990",
+   "site": null,
+   "horaires": null,
+   "lat": 33.882002,
+   "lon": 10.098751,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJgQMHLcZvVRIRnx7p3tw1M48",
+   "releve": "2026-12-21"
+  },
+  {
+   "id": "gmaps-avocat-tunis-cabinet-maitre-ramzi-somrani-avocat",
+   "source": "web",
+   "metier": "avocat",
+   "nom": "Cabinet Maïtre Ramzi Somrani Avocat",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Tunisia",
+   "adresse": "Résidence Ibn Khaldoun Den Den, R436+2Q9, Avenue de L’indépendance, Manouba, Tunisia",
+   "tel": "98703609",
+   "site": null,
+   "horaires": null,
+   "lat": 36.802542,
+   "lon": 10.111976,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJV95PAUUy_RIRtOAXrKGfs8k",
+   "releve": "2026-12-21"
+  },
+  {
+   "id": "gmaps-traducteur-tunis-interprete-assermente",
+   "source": "web",
+   "metier": "traducteur",
+   "nom": "Interprète Assermenté - مترجم محلف",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Tunisia",
+   "adresse": "Bureau N°11-1, Immeuble Amina, 15 Avenue Farhat Hached, Ariana 2080, Tunisia",
+   "tel": "94236707",
+   "site": null,
+   "horaires": null,
+   "lat": 36.855439,
+   "lon": 10.188936,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJObpet041_RIRYXnDB2jXh-0",
+   "releve": "2026-12-21"
   }
  ]
 }
