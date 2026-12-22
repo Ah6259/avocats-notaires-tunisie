@@ -1,26 +1,26 @@
 [
  {
   "page": "",
-  "nom": "recherche par nom (« Amor Law Firm ») : la fiche et son téléphone s'affichent",
+  "nom": "recherche par nom (« abdelkader fenina ») : la fiche et son téléphone s'affichent",
   "etapes": [
    {
     "sel": "#recherche",
-    "valeur": "Amor Law Firm"
+    "valeur": "abdelkader fenina"
    }
   ],
   "lire": ".fiche-carte:not([hidden]) .fc-tel"
  },
  {
   "page": "",
-  "nom": "recherche par nom + gouvernorat (Sousse) : nombre de résultats",
+  "nom": "recherche par nom + gouvernorat (Nabeul) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-g",
-    "valeur": "sousse"
+    "valeur": "nabeul"
    },
    {
     "sel": "#recherche",
-    "valeur": "Amor Law Firm"
+    "valeur": "abdelkader fenina"
    }
   ],
   "lire": "#compte",
@@ -30,11 +30,11 @@
  },
  {
   "page": "",
-  "nom": "recherche par gouvernorat (Sousse) : nombre de résultats",
+  "nom": "recherche par gouvernorat (Nabeul) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-g",
-    "valeur": "sousse"
+    "valeur": "nabeul"
    }
   ],
   "lire": "#compte",
@@ -51,8 +51,8 @@
   "croissant": true
  },
  {
-  "page": "metier/avocat/sousse/",
-  "nom": "métier (Avocats) + gouvernorat (Sousse) : nombre de résultats",
+  "page": "metier/avocat/nabeul/",
+  "nom": "métier (Avocats) + gouvernorat (Nabeul) : nombre de résultats",
   "lire": "#compte",
   "groupe": "metier",
   "ordre": 1,
@@ -75,18 +75,18 @@
   "croissant": true
  },
  {
-  "page": "gouvernorat/sousse/",
-  "nom": "page du gouvernorat (Sousse) : nombre de fiches affiché",
+  "page": "gouvernorat/nabeul/",
+  "nom": "page du gouvernorat (Nabeul) : nombre de fiches affiché",
   "lire": ".hero .intro"
  },
  {
-  "page": "fiche/web-sousse-amor-law-firm/",
-  "nom": "fiche d'un professionnel (Amor Law Firm) : bouton « Appeler » avec le numéro",
+  "page": "fiche/gmaps-avocat-nabeul-abdelkader-fenina/",
+  "nom": "fiche d'un professionnel (abdelkader fenina) : bouton « Appeler » avec le numéro",
   "lire": ".fiche a[data-clic=\"tel\"]"
  },
  {
-  "page": "metier/avocat/sousse/",
-  "nom": "page « Avocats à Sousse » : nombre de fiches affiché",
+  "page": "metier/avocat/nabeul/",
+  "nom": "page « Avocats à Nabeul » : nombre de fiches affiché",
   "lire": ".hero .intro"
  },
  {
