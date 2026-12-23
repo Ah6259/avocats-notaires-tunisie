@@ -194,6 +194,40 @@
           "organisme": true
         }
       ]
+    },
+    {
+      "id": "expert-judiciaire",
+      "osm": [],
+      "fr": "Expert judiciaire",
+      "fr_pl": "Experts judiciaires",
+      "ar": "خبير عدلي",
+      "ar_pl": "الخبراء العدليون",
+      "mots": "expert judiciaire expertise tribunal خبير عدلي اختبار",
+      "liens": [
+        {
+          "url": "https://www.justice.gov.tn/",
+          "fr": "Ministère de la Justice",
+          "ar": "وزارة العدل",
+          "note": {
+            "fr": "liste officielle des experts judiciaires",
+            "ar": "القائمة الرسمية للخبراء العدليين"
+          },
+          "organisme": true
+        }
+      ],
+      "photo": {
+        "fichier": "assets/metiers-photos/expert-judiciaire.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : experts judiciaires",
+          "ar": "صورة توضيحية: الخبراء العدليون"
+        },
+        "auteur": "Stéphane Magnenat",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=3991790"
+      }
     }
   ],
   "liens": [
